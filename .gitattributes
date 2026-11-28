@@ -1,0 +1,2 @@
+Content/FAB/Ballycarbery_castle_ruin/**/*.uasset filter=lfs diff=lfs merge=lfs -text
+Content/FAB/Roman_Column_ruins/**/*.uasset filter=lfs diff=lfs merge=lfs -text
